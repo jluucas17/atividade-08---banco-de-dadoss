@@ -1,0 +1,25 @@
+{
+  "name": "atividade-08---banco-de-dadoss",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jluucas17/atividade-08---banco-de-dadoss.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/jluucas17/atividade-08---banco-de-dadoss/issues"
+  },
+  "homepage": "https://github.com/jluucas17/atividade-08---banco-de-dadoss#readme",
+  "dependencies": {
+    "sqlite": "^5.1.1",
+    "sqlite3": "^6.0.1"
+  },
+  "type": "module"
+}
